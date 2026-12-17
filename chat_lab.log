@@ -1,0 +1,12 @@
+2026-10-28 18:16:39,979  INFO  HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-10-28 18:16:40,069  INFO  HTTP Request: HEAD https://huggingface.co/api/telemetry/https%3A/api.gradio.app/gradio-initiated-analytics "HTTP/1.1 200 OK"
+2026-10-28 18:24:28,999  ERROR  Groq error (AuthenticationError): Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-10-28 18:25:40,310  ERROR  Groq error (AuthenticationError): Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-10-28 18:29:38,787  ERROR  Groq error (AuthenticationError): Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-10-28 18:29:44,687  ERROR  Groq error (AuthenticationError): Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-10-28 18:30:08,246  ERROR  Groq error (AuthenticationError): Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-10-28 18:35:19,282  INFO  Answer done: Groq / openai/gpt-oss-120b, 478.3 tokens/s (measured by Groq, 416 tokens incl. any thinking)
+2026-10-28 18:35:25,945  INFO  Answer done: Groq / openai/gpt-oss-120b, 479.9 tokens/s (measured by Groq, 51 tokens incl. any thinking)
+2026-10-28 18:43:21,260  INFO  Answer done: Groq / openai/gpt-oss-120b, 483.7 tokens/s (measured by Groq, 69 tokens incl. any thinking)
+2026-10-28 18:43:26,175  INFO  Answer done: Groq / openai/gpt-oss-120b, 460.0 tokens/s (measured by Groq, 71 tokens incl. any thinking)
+2026-11-02 17:56:53,853  INFO  Answer done: Groq / openai/gpt-oss-120b, 479.5 tokens/s (measured by Groq, 47 tokens incl. any thinking)
