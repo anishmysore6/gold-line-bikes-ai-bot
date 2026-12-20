@@ -1,4 +1,4 @@
-# Gold Line Bikes AI Chat Lab
+# Gold Line Bikes AI Chat Lab 🚲
 
 ENGR-126 · Vibe Coding with AI · VCU College of Engineering · Project 17a — *Your Own Chat Window, Cloud AI*
 
